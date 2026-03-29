@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <group android:scaleX="0.8"
+      android:scaleY="0.8"
+      android:translateX="10.8"
+      android:translateY="10.8">
+      
+      <!-- Notification Shade Base -->
+      <path
+          android:fillColor="#263238"
+          android:pathData="M20,20 h68 v60 a12,12 0 0,1 -12,12 h-44 a12,12 0 0,1 -12,-12 z"/>
+          
+      <!-- Pull-down Handle -->
+      <path
+          android:fillColor="#546E7A"
+          android:pathData="M44,28 h20 v4 h-20 a2,2 0 0,1 0,-4 z"/>
+          
+      <!-- App 1 (Blue) -->
+      <path
+          android:fillColor="#42A5F5"
+          android:pathData="M30,42 h12 v12 h-12 z"/>
+          
+      <!-- App 2 (Green) -->
+      <path
+          android:fillColor="#66BB6A"
+          android:pathData="M48,42 h12 v12 h-12 z"/>
+          
+      <!-- App 3 (Yellow) -->
+      <path
+          android:fillColor="#FFCA28"
+          android:pathData="M66,42 h12 v12 h-12 z"/>
+          
+      <!-- App 4 (Red) -->
+      <path
+          android:fillColor="#EF5350"
+          android:pathData="M30,60 h12 v12 h-12 z"/>
+          
+      <!-- App 5 (Purple) -->
+      <path
+          android:fillColor="#AB47BC"
+          android:pathData="M48,60 h12 v12 h-12 z"/>
+          
+      <!-- App 6 (Orange) -->
+      <path
+          android:fillColor="#FFA726"
+          android:pathData="M66,60 h12 v12 h-12 z"/>
+  </group>
+</vector>

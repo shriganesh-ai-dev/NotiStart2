@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/slot_container"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="2dp"> 
+    <!-- Minimal padding just to keep icons off the exact edges -->
+
+    <ImageView
+        android:id="@+id/slot_icon"
+        android:layout_width="40dp" 
+        android:layout_height="40dp"
+        android:scaleType="fitCenter" /> 
+        <!-- Increased to 40dp for a fuller look -->
+
+    <TextView
+        android:id="@+id/slot_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="10sp"
+        android:gravity="center"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:textColor="#FFFFFF" />
+</LinearLayout>
